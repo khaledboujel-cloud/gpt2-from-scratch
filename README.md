@@ -89,10 +89,12 @@ gpt2-data
 gpt2-bigram --steps 3000
 
 # 3. Train a 512-token BPE vocabulary
-gpt2-bpe --input data/raw/tinyshakespeare.txt --vocab-size 512 --output data/bpe.json
+gpt2-bpe --input data/raw/tinyshakespeare.txt --vocab-size 512 --max-chars 120000 \
+    --output data/bpe.json
 
 # 4. Compare it with GPT-2's tokenizer
-python scripts/compare_tokenizers.py --corpus data/raw/tinyshakespeare.txt
+python scripts/compare_tokenizers.py --corpus data/raw/tinyshakespeare.txt \
+    --max-chars 120000
 ```
 
 `gpt2-bigram --sample-only checkpoints/bigram.pt --sample-tokens 300` samples
@@ -131,8 +133,8 @@ of correctness, and the comparison is recorded in
 `benchmarks/tokenizer-comparison.json`.
 
 On the full 1,115,394-byte corpus, the shipped 512-token tokenizer produces
-714,359 tokens (1.56 bytes per token). Training it took 4.8 s on 120,000
-characters.
+714,359 tokens (1.56 bytes per token) and round-trips it exactly. Training it
+took about 5 s on 120,000 characters.
 
 ## Design notes
 
