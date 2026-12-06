@@ -1,0 +1,16 @@
+{
+  "corpus": "data/raw/tinyshakespeare.txt",
+  "bytes": 200000,
+  "trained_on_chars": 120000,
+  "ours": {
+    "vocab_size": 512,
+    "tokens": 120548,
+    "bytes_per_token": 1.659,
+    "train_seconds": 4.49
+  },
+  "gpt2": {
+    "vocab_size": 50257,
+    "tokens": 60826,
+    "bytes_per_token": 3.288
+  }
+}
