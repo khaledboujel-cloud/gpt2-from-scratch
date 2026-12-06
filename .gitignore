@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Environments
+.venv/
+venv/
+env/
+
+# Tests and tools
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Datasets: downloaded and tokenised corpora are reproducible, not source
+data/raw/
+data/processed/
+
+# Training artefacts
+checkpoints/
+runs/
+*.pt
+*.pth
+*.safetensors
+
+# Logs and editor files
+logs/
+*.log
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
