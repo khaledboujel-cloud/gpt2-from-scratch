@@ -26,7 +26,7 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--corpus", type=Path, default=Path("data/raw/tinyshakespeare.txt"))
     parser.add_argument("--vocab-size", type=int, default=512)
-    parser.add_argument("--max-chars", type=int, default=200_000)
+    parser.add_argument("--max-chars", type=int, default=120_000)
     parser.add_argument("--eval-chars", type=int, default=200_000)
     parser.add_argument("--json", type=Path, default=None)
     args = parser.parse_args(argv)

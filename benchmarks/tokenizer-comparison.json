@@ -6,7 +6,7 @@
     "vocab_size": 512,
     "tokens": 120548,
     "bytes_per_token": 1.659,
-    "train_seconds": 4.49
+    "train_seconds": 5.03
   },
   "gpt2": {
     "vocab_size": 50257,
