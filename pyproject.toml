@@ -31,6 +31,7 @@ dev = [
 [project.scripts]
 gpt2-data = "gpt2scratch.data:main"
 gpt2-bigram = "gpt2scratch.bigram:main"
+gpt2-bpe = "gpt2scratch.bpe:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
